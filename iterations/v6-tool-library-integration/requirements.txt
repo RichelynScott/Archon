@@ -66,7 +66,7 @@ jsonschema-specifications==2024.10.1
 jsonschema_rs==0.25.1
 langchain-core==0.3.33
 langgraph==0.2.69
-langgraph-checkpoint==2.0.10
+langgraph-checkpoint==4.1.1
 langgraph-cli==0.1.71
 langgraph-sdk==0.1.51
 langsmith==0.3.6
